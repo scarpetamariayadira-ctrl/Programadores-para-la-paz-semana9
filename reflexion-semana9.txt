@@ -1,0 +1,8 @@
+Que las plataformas comunitarias funcionen de forma estable y segura es fundamental porque son el canal principal de comunicación, organización y gestión colectiva.
+
+Primero, la estabilidad asegura que la información, reportes y acuerdos estén disponibles cuando se necesiten, sin interrupciones que frenen la participación. Si cae frecuentemente, la comunidad pierde confianza y deja de colaborar.
+
+Por otro lado, la seguridad protege los datos personales y la información sensible que circula en el sistema. Evita alteraciones indebidas, filtraciones o accesos no autorizados que pudieran dañar a los participantes o desvirtuar el trabajo colectivo.
+
+Además, un entorno confiable permite escalar el servicio a medida que crece la comunidad, manteniendo el orden y el control. En resumen, estabilidad y seguridad no son detalles técnicos: son la base para que la plataforma sea útil, inclusiva y digna de confianza.	
+

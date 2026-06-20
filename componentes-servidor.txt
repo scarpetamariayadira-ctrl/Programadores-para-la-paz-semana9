@@ -1,0 +1,15 @@
+Sistema operativo:
+Es la base que administra el hardware, memoria y procesos del equipo. Permite que Node.js y otras aplicaciones se ejecuten de forma ordenada y segura, gestionando también los accesos de red.
+
+Node.js:
+Es el entorno que permite correr código JavaScript fuera del navegador. Brinda las herramientas para crear servidores eficientes, manejar solicitudes y conectar con módulos como Express.
+
+Aplicación server.js:
+Es el programa principal donde se definen las rutas, respuestas y reglas del servicio. Organiza qué devolverá el servidor según la dirección que consulte el usuario.
+
+Puerto:
+Es el punto de entrada numérico (en este caso el 3000) por donde el sistema identifica y dirige el tráfico hacia tu aplicación. Permite que varios servicios funcionen al mismo tiempo sin confundirse.
+
+Logs:
+Son registros de todo lo que ocurre: accesos, errores, tiempos de respuesta y eventos. Ayudan a detectar fallos, verificar uso y mantener la estabilidad del servicio.
+

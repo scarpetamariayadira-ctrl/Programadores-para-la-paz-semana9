@@ -1,0 +1,6 @@
+Al ejecutar el comando `node server.js`, el archivo se procesa y se levanta el servicio web, quedando a la espera de conexiones sin cerrar la terminal.
+
+En la terminal aparece el mensaje: "Servidor ejecutándose en puerto 3000", confirmando que está activo y escuchando en esa dirección.
+
+Al visitar la ruta `/estado`, el servidor responde con un objeto JSON estructurado: indica que el servicio está operativo y especifica que se trata de una API para uso comunitario. No se generan errores si la ejecución fue correcta y el puerto está libre.
+
